@@ -13,6 +13,7 @@ One of the challenges of approaching `eureka.js` with [HTML-first](http://markup
 Whenever a media items receives focus it is allowed to occupy more space than the other items. Items can receive focus from being tapped, clicked, or tabbed to using [keyboard shortcuts](https://github.com/jpdevries/eureka#keyboard-shortcuts).
 
 #### Focused Item on the iPhone 6.
+(thumb view)
 ![](http://j4p.us/image/142S1x2i1w2f/Screen%20Shot%202015-04-25%20at%2010.59.21%20PM.png)
 
 #### Focused item on the iPad
