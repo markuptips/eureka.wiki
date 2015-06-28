@@ -1,0 +1,27 @@
+### Example directoryRequestURL Response
+```json
+{  
+   "total":3,
+   "cd":".\/",
+   "cs":"0",
+   "results":[  
+      {  
+         "filename":"DSC02396",
+         "src":"http:\/\/jpdevries.s3.amazonaws.com\/mediabrowser\/assets\/images\/DSC02396.jpg",
+         "filesize":"1048576",
+         "dimensions":"600x600",
+         "editedon":"1266469440"
+      },
+      {  
+         "filename":"DSC02491.jpg",
+         "src":"http:\/\/jpdevries.s3.amazonaws.com\/mediabrowser\/assets\/images\/DSC02491.jpg",
+         "filesize":"1024",
+         "dimensions":"600x600",
+         "editedon":"1353215040"
+      },
+      {  
+         "directory":"foolder"
+      }
+   ]
+}
+```
