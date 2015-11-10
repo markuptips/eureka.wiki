@@ -3,6 +3,8 @@ We really think we found something with `eureka.js`, but what software shouldn't
 ## 0.1.0
 Anything considered to be "core functionality" for the ability to browse and upload media is complete. Provided endpoints to consume JSON over XHR, `eureka.js` allows web developers to use this component as a simple media browser. `localStorage` is used to remember user preferences and app states and a `muckboot.eureka.js` script is available for `non-HTML first` workflows.  
 
+On par feature wise with the MODX Media Browser so that Eureka can be used as an alternative.
+
 _Note: `eureka.js` does not do things like close or destroy itself when an image is chosen, it simply dispatches a `EurekaFoundIt` event. This is due to the un-opinionated nature of `eureka.js`; you may have to do a little more work with things like manually animating out and destroying the component but the flexibility of the user's experience is yours._
 
 ## 0.2.0
