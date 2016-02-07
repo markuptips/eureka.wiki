@@ -43,5 +43,5 @@ Eureka currently supports up to four different views for browsing media. The def
 #### Eureka Grid View
 ![](http://j4p.us/image/1n1A1t0w2c0X/Screen%20Shot%202015-04-25%20at%2011.11.59%20PM.png)
 
-#### Eureka Sliver View
-![](http://j4p.us/image/1n3k1s1r0m22/Screen%20Shot%202015-04-25%20at%2011.12.37%20PM.png)
+#### Eureka List View
+![](http://j4p.us/1d060J0I2x09/Screen%20Shot%202016-02-06%20at%209.30.18%20PM.png)
