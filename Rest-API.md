@@ -1,5 +1,3 @@
-## 🗄 Rest API
-
 To do:
  - Configurable base URL, ie: `core/components/eureka`
  - sync forms (form data endpoints rather than URL params)
