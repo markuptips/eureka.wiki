@@ -22,6 +22,45 @@ Retrieve a list of top&ndash;level directories of a given media source
 ]
 ```
 
+To improve the user experience, you may recursively return as many `"children"` subdirectories as you like. This will allow users to more effortlessly browse as directories become available sooner.
+
+```json
+[
+   {
+      "name":"assets",
+      "cd":"assets",
+      "children":[
+         {
+            "name":"img",
+            "cd":"assets/img",
+            "children":[
+               {
+                  "name":"hawaii",
+                  "cd":"assets/img/hawaii"
+               },
+               {
+                  "name":"redwoods",
+                  "cd":"assets/img/redwoods"
+               }
+            ]
+         },
+         {
+            "name":"screenshots",
+            "cd":"assets/screenshots"
+         },
+         {
+            "name":"uploads",
+            "cd":"assets/uploads"
+         }
+      ]
+   },
+   {
+      "name":"foo",
+      "cd":"foo"
+   }
+]
+```
+
 
 
 
