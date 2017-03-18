@@ -1,4 +1,10 @@
-To demonstrate server side rendering via Node this example assumes you are using Express, Formidable, and some promises.
+To demonstrate server side rendering via Node this example assumes you are using Express, Formidable, and some promises we will elaborate on that handle getting the media source data to be served.
+
+### `getMediaSources`
+Your REST API needs to supply the media browser with JSON data for all available media source objects. Modify the promise returned by the `getMediaSources` function to do just that as needed.
+
+### `getDirectoryListing`
+Your REST API needs to supply the media browser with JSON data for the current directory contents. Modify the promise returned by the `getMediaSources` function to do just that as needed.
 
 ```js
 import React from 'react';
