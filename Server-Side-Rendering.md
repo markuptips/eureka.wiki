@@ -57,6 +57,16 @@ function handleEurekaPostChosen(req, res, fields) {
   </html>`);
 }
 
+
+ /*___   __                                     ___      
+/\  __`\/\ \                                   /\_ \     
+\ \ \/\ \ \ \/'\             ___    ___     ___\//\ \    
+ \ \ \ \ \ \ , <            /'___\ / __`\  / __`\\ \ \   
+  \ \ \_\ \ \ \\`\   __    /\ \__//\ \L\ \/\ \L\ \\_\ \_
+   \ \_____\ \_\ \_\/\ \   \ \____\ \____/\ \____//\____\
+    \/_____/\/_/\/_/\ \/    \/____/\/___/  \/___/ \/____/
+                     \/  You probably don't need to change the rest very much */
+
 app.get('/eureka', (req, res) => {
   serveEurekaPage(req, res);
 });
