@@ -44,5 +44,9 @@ WIP
 ## Accessible Modal
 
 ## Dynamic Data List
+The VirtualDOM enables us to achieve remarkable accessibility considerations with ease.  
+One example of this is Eureka's use of `<datalist>`. A `<datalist>` representing the files of the current media items offers a list of pre&ndash;defined options for filtering the data grid.
+
+[Try it out](https://reacteureka.herokuapp.com/#eureka__filter)
 
 ![](http://j4p.us/0d2n0q3H3y0Z/datalist.gif)
