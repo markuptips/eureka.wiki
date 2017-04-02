@@ -65,14 +65,14 @@ To improve the user experience, you may recursively return as many `"children"` 
 
 
 Retrieve a list of media items and subdirectories of a given directory of a given media source
-`GET` `/media/sources/:source?dir=assets%2Fimg`
+`GET` `/media/sources/:source?path=assets%2Fimg`
 
 ```json
 [
    {
       "filename":"DSC02469.jpg",
       "directory":"assets/img/",
-      "absolutePath":"/sources/filesystem/assets/img/DSC02469.jpg",
+      "path":"/sources/filesystem/assets/img/DSC02469.jpg",
       "absoluteURL":"/sources/filesystem/assets/img/DSC02469.jpg",
       "editedOn":"2017-02-16T04:44:07.000Z",
       "dimensions":[
@@ -84,14 +84,14 @@ Retrieve a list of media items and subdirectories of a given directory of a give
    {
       "foldername":"hawaii",
       "directory":"assets/img/hawaii",
-      "absolutePath":"/sources/filesystem/assets/img/hawaii",
+      "path":"/sources/filesystem/assets/img/hawaii",
       "absoluteURL":"/sources/filesystem/assets/img/hawaii",
       "editedOn":"2017-03-12T23:22:59.000Z"
    },
    {
       "foldername":"redwoods",
       "directory":"assets/img/redwoods",
-      "absolutePath":"/sources/filesystem/assets/img/redwoods",
+      "path":"/sources/filesystem/assets/img/redwoods",
       "absoluteURL":"/sources/filesystem/assets/img/redwoods",
       "editedOn":"2017-02-20T08:46:06.000Z"
    }
@@ -99,22 +99,22 @@ Retrieve a list of media items and subdirectories of a given directory of a give
 ```
 
 #### Delete a given media item of a given media source
-`DELETE` `/media/sources/:source?absolutePath=assets%2Fimg%2Fturtle.jpg`
+`DELETE` `/media/sources/:source?path=assets%2Fimg%2Fturtle.jpg`
 ```json
 true
 ```
 
 #### Upload files to a given directory of a given media source
-`POST` `/media/sources/:source?dir=assets%2Fimg`
+`POST` `/media/sources/:source?path=assets%2Fimg`
 
-Send files as FormData of body of request. The response will contain a fresh list of subdirectories and media items of `dir` once othe items have been uploaded
+Send files as FormData of body of request. The response will contain a fresh list of subdirectories and media items of `path` once the items have been uploaded
 
 ```json
 [
    {
       "filename":"Love_What_You_Do_print_04_web.jpg",
       "directory":"assets/img",
-      "absolutePath":"/sources/filesystem/assets/img/Love_What_You_Do_print_04_web.jpg",
+      "path":"/sources/filesystem/assets/img/Love_What_You_Do_print_04_web.jpg",
       "absoluteURL":"/sources/filesystem/assets/img/Love_What_You_Do_print_04_web.jpg",
       "editedOn":"2017-03-13T15:02:55.000Z",
       "dimensions":[
@@ -126,7 +126,7 @@ Send files as FormData of body of request. The response will contain a fresh lis
    {
       "filename":"digital_thumb.png",
       "directory":"assets/img",
-      "absolutePath":"/sources/filesystem/assets/img/digital_thumb.png",
+      "path":"/sources/filesystem/assets/img/digital_thumb.png",
       "absoluteURL":"/sources/filesystem/assets/img/digital_thumb.png",
       "editedOn":"2017-03-13T15:02:55.000Z",
       "dimensions":[
@@ -138,7 +138,7 @@ Send files as FormData of body of request. The response will contain a fresh lis
    {
       "filename":"digital_thumb_landscape.png",
       "directory":"assets/img",
-      "absolutePath":"/sources/filesystem/assets/img/digital_thumb_landscape.png",
+      "path":"/sources/filesystem/assets/img/digital_thumb_landscape.png",
       "absoluteURL":"/sources/filesystem/assets/img/digital_thumb_landscape.png",
       "editedOn":"2017-03-13T15:02:55.000Z",
       "dimensions":[
@@ -150,13 +150,13 @@ Send files as FormData of body of request. The response will contain a fresh lis
    {
       "foldername":"hawaii",
       "directory":"assets/img/hawaii",
-      "absolutePath":"/sources/filesystem/assets/img/hawaii",
+      "path":"/sources/filesystem/assets/img/hawaii",
       "absoluteURL":"/sources/filesystem/assets/img/hawaii"
    },
    {
       "foldername":"redwoods",
       "directory":"assets/img/redwoods",
-      "absolutePath":"/sources/filesystem/assets/img/redwoods",
+      "path":"/sources/filesystem/assets/img/redwoods",
       "absoluteURL":"/sources/filesystem/assets/img/redwoods"
    }
 ]
@@ -174,7 +174,7 @@ Return a fresh listing of the entire directory.
    {
       "filename":"DSC02525.jpg",
       "directory":"/sources/filesystem/assets/img/hawaii",
-      "absolutePath":"/sources/filesystem/assets/img/hawaii/DSC02525.jpg",
+      "path":"/sources/filesystem/assets/img/hawaii/DSC02525.jpg",
       "absoluteURL":"/sources/filesystem/assets/img/hawaii/DSC02525.jpg",
       "editedOn":"2017-02-16T04:44:09.000Z",
       "dimensions":[
@@ -186,7 +186,7 @@ Return a fresh listing of the entire directory.
    {
       "filename":"sea.jpg",
       "directory":"/sources/filesystem/assets/img/hawaii",
-      "absolutePath":"/sources/filesystem/assets/img/hawaii/sea.jpg",
+      "path":"/sources/filesystem/assets/img/hawaii/sea.jpg",
       "absoluteURL":"/sources/filesystem/assets/img/hawaii/sea.jpg",
       "editedOn":"2017-02-16T04:44:09.000Z",
       "dimensions":[
