@@ -73,6 +73,7 @@ Retrieve a list of media items and subdirectories of a given directory of a give
       "filename":"DSC02469.jpg",
       "directory":"assets/img/",
       "path":"/sources/filesystem/assets/img/DSC02469.jpg",
+      "An adult turtle laying in the sand",
       "absoluteURL":"/sources/filesystem/assets/img/DSC02469.jpg",
       "editedOn":"2017-02-16T04:44:07.000Z",
       "dimensions":[
