@@ -1,7 +1,23 @@
-To do:
+## Rest Endpoints
+
+| Route  | HTTP Verb | Description |
+| ------------- | ------------- | ------------- |
+| `/media/sources`  | `GET`  | Retrieve a list of media sources
+| `/media/sources/:source`  | `GET`  | Retrieve a list of top–level directories of a given media source
+| `/media/sources/:source?path=assets%2Fimg`  | `GET`  | Retrieve a list of media items and subdirectories of a given directory of a given media source
+| `/media/sources/:source?path=assets%2Fimg%2Fturtle.jpg`  | `DELETE`  | Delete a given media item of a given media source
+| `/media/sources/:source?path=assets%2Fimg`  | `POST`  | Upload files to a given directory of a given media source
+| `/media/sources/:source?path=assets%2Fimg%2turtle.jpg&name=sea.jpg`  | `PUT`  | Rename a given media item of a given media source
+| `/media/sources/:source?path=assets%2Fimg&name=images`  | `PUT`  | Rename a given directory of a given media source
+
+
+
+
+## Todo
  - Configurable base URL, ie: `core/components/eureka`
  - sync forms (form data endpoints rather than URL params)
 
+## Example Responses
 Retrieve a list of media sources
 `GET` `/media/sources`
 
