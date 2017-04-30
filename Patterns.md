@@ -1,3 +1,5 @@
+![](http://j4p.us/2I030K2t1l26/Screen%20Shot%202017-04-30%20at%205.02.57%20PM.png)
+
 ## Progressive Enhancement
 
 ## Server Side Rendering
