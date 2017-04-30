@@ -9,6 +9,7 @@
 | `/media/sources/:source?path=assets%2Fimg`  | `POST`  | Upload files to a given directory of a given media source
 | `/media/sources/:source?path=assets%2Fimg%2turtle.jpg&name=sea.jpg`  | `PUT`  | Rename a given media item of a given media source
 | `/media/sources/:source?path=assets%2Fimg&name=images`  | `PUT`  | Rename a given directory of a given media source
+| `/media/attachments/:source`  | `POST`  | Server a zip file build from posted form data with `cd`, `cs`, and list of `zip-files[]`
 
 
 
